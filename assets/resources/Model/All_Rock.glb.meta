@@ -1,0 +1,119 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9",
+  "files": [],
+  "subMetas": {
+    "f9cec": {
+      "importer": "gltf-mesh",
+      "uuid": "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@f9cec",
+      "displayName": "",
+      "id": "f9cec",
+      "name": "Round.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2349": {
+      "importer": "gltf-mesh",
+      "uuid": "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@e2349",
+      "displayName": "",
+      "id": "e2349",
+      "name": "Mesh.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1563
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ca1a1": {
+      "importer": "gltf-scene",
+      "uuid": "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@ca1a1",
+      "displayName": "",
+      "id": "ca1a1",
+      "name": "All_Rock.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@f9cec",
+        "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@e2349"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "b6b5fc8b-4b20-40ed-a638-d3f7fe5133e9@ca1a1"
+      ]
+    },
+    "meshOptimize": {
+      "enable": false
+    },
+    "meshCompress": {
+      "compress": true,
+      "enable": true
+    },
+    "meshSimplify": {
+      "enable": true,
+      "targetRatio": 0.49
+    },
+    "legacyFbxImporter": false,
+    "allowMeshDataAccess": true,
+    "addVertexColor": false,
+    "generateLightmapUVNode": false,
+    "meshOptimizer": {
+      "enable": false,
+      "algorithm": "simplify",
+      "simplifyOptions": {
+        "targetRatio": 1,
+        "enableSmartLink": true,
+        "agressiveness": 7,
+        "maxIterationCount": 100
+      }
+    }
+  }
+}
